@@ -93,7 +93,7 @@ Open issues, PRs, and contributions are very welcome.
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=<JaaiDead>&theme=dracula)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jaaidead&theme=dracula)
 
 </div>
 
