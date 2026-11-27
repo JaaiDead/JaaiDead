@@ -93,7 +93,7 @@ Open issues, PRs, and contributions are very welcome.
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JaaiDead&theme=tokyo-night&hide_border=true&bg_color=0d0f14&color=7F77DD&line=1D9E75&point=ffffff)](https://github.com/ashutosh00710/github-readme-activity-graph)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=<JaaiDead>&theme=dracula)
 
 </div>
 
